@@ -1,0 +1,43 @@
+.system-status {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 0.9rem;
+}
+
+.system-status strong {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.system-status span {
+  opacity: 0.9;
+}
+
+.system-status em {
+  font-style: normal;
+  font-weight: 600;
+  text-transform: lowercase;
+}
+
+.system-status--ok {
+  background: linear-gradient(90deg, #1b4332, #2d6a4f);
+  color: #d8f3dc;
+}
+
+.system-status--warn {
+  background: #6b4e16;
+  color: #fff3cd;
+}
+
+.system-status--error {
+  background: #5c1a1a;
+  color: #ffd6d6;
+}
+
+.system-status--loading {
+  background: #1d3557;
+  color: #caf0f8;
+}

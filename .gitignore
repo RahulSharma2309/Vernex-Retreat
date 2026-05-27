@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+**/bin/
+**/obj/
+*.tsbuildinfo
+
+# Environment (keep examples)
+.env
+.env.local
+!.env.example
+!.env.local.example
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Docker
+.docker/
+
+# Test / coverage
+coverage/
