@@ -11,8 +11,10 @@ build/
 # Environment (keep examples)
 .env
 .env.local
+.env.uat
 !.env.example
 !.env.local.example
+!.env.uat.example
 
 # Logs & OS
 *.log
@@ -20,6 +22,7 @@ build/
 Thumbs.db
 
 # IDE
+.vs/
 .vscode/*
 !.vscode/extensions.json
 .idea/

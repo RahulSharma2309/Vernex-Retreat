@@ -1,4 +1,5 @@
-const apiBaseUrl = import.meta.env.VITE_API_BASE_URL ?? 'http://localhost:5000/api';
+// Relative /api uses Vite proxy (dev) or nginx proxy (Docker) — same origin as the page.
+const apiBaseUrl = import.meta.env.VITE_API_BASE_URL ?? '/api';
 
 export type HealthResponse = {
   status: string;

@@ -1,4 +1,4 @@
-# SereniTrip Full-Stack Sprint Playbook (Backend + Frontend, Agile, Microservices)
+# Vernex Retreat Full-Stack Sprint Playbook (Backend + Frontend, Agile, Microservices)
 
 This file is a **step-by-step implementation guide** for turning the current dummy front-end into a **real, shippable full-stack product**—implemented progressively in **sprints** so UAT can happen **every sprint** on another laptop (your wife’s).
 
